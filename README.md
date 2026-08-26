@@ -5,10 +5,10 @@ Meu nome é Marcus. Sou estudante do bacharelado em Ciência da Computação na 
 我叫马库斯，是里约热内卢州立大学 (UERJ) 计算机科学专业的本科生，目前在读第六学期，对后端开发和计算建模感兴趣.
 
 
--  I’m currently working on ... Aplicativo para modelagem computacional do decaimento radioativo resolvido através de técnicas de diagonalização de matrizes [Calculadora-decaimento radioativo](https://tinyurl.com/mr3723es) , programaçao competitiva
--  I’m currently learning C++,Banco de dados , Algoritmos em Grafos
--  I’m looking to collaborate on projetos opensource
-- contato :
+-  Trabalhando no meu projeto de iniciação científica- modelagem computacional do decaimento radioativo resolvido através de técnicas de diagonalização de matrizes [Calculadora-decaimento radioativo](https://tinyurl.com/mr3723es) , programaçao competitiva;
+-  Atualmente estou aprendendo C++,Banco de dados , Algoritmos em Grafos;
+-  Em busca projetos opensource para contribuir!
+- contato : damaso.marcus@graduacao.uerj.br
 
 <!--
 **MarcusDamaso/MarcusDamaso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
