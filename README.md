@@ -1,4 +1,6 @@
-## Hi there 👋
+## Olá! 
+
+Meu nome é Marcus, sou um estudante do curso bachalerado em ciencia da computação na UERJ, atualmente no sexto periodo 
 
 
 - 🔭 I’m currently working on ...
